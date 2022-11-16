@@ -1,1 +1,1 @@
-Welcome to the design-system wiki!
+customizable, opinionated with carefully crafted APIs, for exploration & fun.
